@@ -1,0 +1,63 @@
+*{
+    padding:0;
+    margin: 0;
+}
+.container{
+background-image: url("/WebProjects/images/one_piece.jpg");
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+height:100%;
+}
+.container>.connecting_links>.ul_list{
+text-align: right;
+padding-right: 100px;
+padding-bottom: 5px;
+}
+#pre{
+padding-top: 5px;
+padding-left: 3%;
+font-size: 20px;
+text-transform: uppercase;
+}
+.container>.connecting_links>.ul_list li {
+display: inline;
+padding-left: 70px;
+}
+.container>.connecting_links>.ul_list li a{
+text-decoration: none;
+font-size: 17px;
+color:white;
+}
+.container>.connecting_links>.ul_list li a:hover{
+color:red;
+text-decoration: underline;
+}
+#piece_1{
+font-size: 100px;
+padding: 100px 0px 0px 50px;
+text-transform: uppercase;
+}
+.para{
+height: 400px;
+width: 400px;
+padding-left: 75px;
+text-align: justify;
+}
+#button{
+background-color: red;
+text-align: center;
+font-size: 30px;
+margin: 3px;
+padding: 3px;
+border:none;
+border-radius: 5px;
+}
+#button a{
+text-decoration: none;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+color:white;
+}
+#button a:hover{
+color:pink;
+}
